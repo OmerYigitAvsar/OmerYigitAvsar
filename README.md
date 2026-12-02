@@ -2,7 +2,7 @@
 
 I'm a fourth-year Software Engineering student at Fırat University in Türkiye. I build games in Unity with C#, with a focus on gameplay programming. I completed an Erasmus+ study period in Bucharest, Romania.
 
-**I'm seeking junior Unity Developer and Game Developer roles.**
+**I'm currently seeking a Game Programming or Unity Development internship for the Spring 2027 semester.**
 
 ## Technical Skills
 
